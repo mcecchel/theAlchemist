@@ -182,7 +182,8 @@ html[data-lens] .lens-pill{ opacity:1; transform:none; pointer-events:auto; bord
 }
 .lens-gate > *:not(.particles-canvas){ position:relative; z-index:1; }
 .lens-gate .particles-canvas{ z-index:0; }
-.lens-gate h1{ font-size:clamp(1.8rem,4vw,2.6rem); margin:10px 0 4px; }
+.lens-gate h1{ font-size:clamp(2rem,4.3vw,2.8rem); margin:0 0 34px; }
+.lens-gate .hero-eyebrow{ margin:38px 0 0; color:var(--dim); font-size:.68rem; }
 html[data-lens] .lens-gate{ display:none; }
 html:not([data-lens]) body{ overflow:hidden; }
 html:not([data-lens]) body > *:not(.lens-gate){ display:none; }
@@ -249,24 +250,26 @@ html:not([data-lens]) body > *:not(.lens-gate){ display:none; }
 .hero-inner{ width:100%; max-width:var(--wrap); padding:90px 5% 0; position:relative; z-index:1; text-align:center; }
 .hero-eyebrow{
 	font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.28em; text-transform:uppercase;
-	color:var(--dim); margin-bottom:16px;
+	color:var(--dim); margin-bottom:36px;
 }
 .hero .hero-eyebrow{ font-weight:700; }
 .hero h1{
 	font-size:clamp(2.1rem,5.4vw,4rem);
 	line-height:1.06; max-width:17ch; margin:0 auto;
 }
+html[data-lens="dev"] .hero h1{ max-width:min(28ch,100%); }
 .w-design{ color:var(--blue); }
 .w-dev{ color:var(--magenta); }
-.hero-sub{ margin-top:20px; color:var(--dim); font-size:1rem; max-width:54ch; margin-inline:auto; }
+.hero-sub{ margin-top:40px; color:var(--dim); font-size:1rem; max-width:54ch; margin-inline:auto; }
+html[data-lens="dev"] .hero-sub{ max-width:min(78ch,100%); }
 
 /* --- selettore duale ------------------------------------------------------ */
-.lens-picker{ display:grid; grid-template-columns:1fr 1fr; gap:18px; max-width:660px; margin:36px auto 0; }
+.lens-picker{ display:grid; grid-template-columns:1fr 1fr; gap:18px; width:min(800px,100%); margin:0 auto; }
 .lens-card{
-	position:relative; text-align:left; cursor:pointer; overflow:hidden;
+	position:relative; display:flex; flex-direction:column; text-align:left; cursor:pointer; overflow:hidden;
 	background:rgba(242,241,248,.035);
 	border:1px solid rgba(242,241,248,.14);
-	padding:22px 22px 20px;
+	min-height:238px; padding:30px 28px 26px;
 	transition:transform .25s ease, border-color .3s ease, background .3s ease;
 }
 .lens-card::before{
@@ -286,17 +289,25 @@ html:not([data-lens]) body > *:not(.lens-gate){ display:none; }
 .lens-card.is-design{ --c:60,133,255; }
 .lens-card.is-dev{ --c:197,64,182; }
 .lens-card .lc-kicker{
-	font-family:var(--ff-mono); font-size:.62rem; letter-spacing:.16em; text-transform:uppercase;
+	position:absolute; top:16px; left:28px;
+	font-family:var(--ff-mono); font-size:.62rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
 	color:rgb(var(--c));
 }
-.lens-card h2{ font-size:1.5rem; margin:8px 0 6px; }
+.lens-card-copy{ display:flex; flex:1; flex-direction:column; justify-content:center; }
+.lens-card h2{ font-size:1.5rem; margin:0 0 10px; }
 .lens-card p{ font-size:.85rem; color:var(--dim); line-height:1.45; }
 .lens-card .lc-stack{
-	margin-top:12px; font-family:var(--ff-mono); font-size:.62rem; letter-spacing:.08em; color:var(--dim);
+	margin:0; padding-top:18px; font-family:var(--ff-mono); font-size:.62rem; letter-spacing:.08em; color:var(--dim);
 }
 @media (max-width:640px){
+	.lens-gate h1{ margin-bottom:28px; }
+	.lens-gate .hero-eyebrow{ margin-top:30px; font-size:.6rem; letter-spacing:.18em; }
 	.lens-picker{ grid-template-columns:1fr; gap:12px; }
+	.lens-card{ min-height:0; padding:46px 22px 22px; }
+	.lens-card .lc-kicker{ top:14px; left:22px; }
 	.hero-inner{ padding-top:76px; }
+	.hero-eyebrow{ margin-bottom:28px; }
+	.hero-sub{ margin-top:30px; }
 }
 
 /* passata di spray al cambio profilo */

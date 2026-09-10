@@ -68,11 +68,11 @@ Cambia:
 
 Il profilo scelto segue il visitatore tra le pagine (query string `?lens=dev` + `localStorage`), e uno script inline in `<head>` lo applica prima del primo paint per evitare il flash del gate ai visitatori di ritorno.
 
-## Cosa manca (da fare a te)
+## Checklist
 
-- `assets/img/` — sostituisci i placeholder con le immagini vere (i nomi dei file sono già quelli giusti nell'HTML)
-- Link LinkedIn e GitHub: cerca `href="#"` nelle 4 pagine
-- Foto profilo in `about.html` (`assets/img/about-photo.svg`)
+- [x] Inserire gli asset richiesti in `assets/img/` (i nomi dei file corrispondono a quelli usati nell'HTML)
+- [x] Inserire i link reali a LinkedIn e GitHub nelle 4 pagine
+- [x] Inserire la foto profilo (`assets/img/about-photo.svg`)
 
 ## Tipografia
 
