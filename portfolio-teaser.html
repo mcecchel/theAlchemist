@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Portfolio in arrivo — Marianna Cecchelli</title>
+	<meta name="description" content="Il portfolio di Marianna Cecchelli è in aggiornamento. I progetti saranno online presto.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/fonts.css">
+	<link rel="stylesheet" href="css/style.css">
+	<style>
+		.teaser-section{ min-height:calc(100vh - 190px); display:flex; align-items:center; }
+		.teaser-layout{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr); gap:8vw; align-items:center; }
+		.teaser-title{ font-size:clamp(3.4rem,9vw,8rem); line-height:.95; max-width:8ch; color:var(--text); }
+		.teaser-title strong{ color:var(--dom); display:block; }
+		.teaser-copy{ max-width:42ch; }
+		.teaser-copy p{ color:var(--dim); font-size:1.08rem; margin-top:24px; }
+		.teaser-copy p:first-child{ margin-top:0; color:var(--text); font-size:1.25rem; }
+		.teaser-note{ border-left:2px solid var(--dom); padding:24px 0 24px 26px; }
+		.teaser-note span{ display:block; font-family:var(--ff-mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--dom); margin-bottom:16px; }
+		.teaser-note p{ color:var(--text); font-size:1.45rem; line-height:1.25; }
+		.teaser-back{ display:inline-block; margin-top:34px; border-bottom:2px solid var(--dom); padding-bottom:5px; font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
+		@media (max-width:700px){ .teaser-section{ min-height:auto; } .teaser-layout{ grid-template-columns:1fr; gap:54px; } .teaser-title{ font-size:clamp(3.5rem,18vw,6rem); } }
+	</style>
+	<script>
+	(function(){
+		try{
+			var params = new URLSearchParams(location.search);
+			if (params.has('reset')) localStorage.removeItem('mc-lens');
+			else {
+				var l = params.get('lens') || localStorage.getItem('mc-lens');
+				if (l === 'design' || l === 'dev') document.documentElement.setAttribute('data-lens', l);
+			}
+		} catch(e){}
+	})();
+	</script>
+</head>
+<body>
+	<div class="lens-gate">
+		<canvas id="gate-particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+		<canvas id="particles-canvas" aria-hidden="true" style="display:none"></canvas>
+		<h1>Di cosa hai bisogno?</h1>
+		<div class="lens-picker" role="group" aria-label="Scegli il profilo da cui guardare il portfolio">
+			<button type="button" class="lens-card is-design" data-set-lens="design" aria-pressed="false">
+				<span class="lc-kicker">Profilo 01</span>
+				<div class="lens-card-copy"><h2>Designer</h2><p>Disegno identità e sistemi visivi coerenti, dal concept all'interfaccia.</p></div>
+				<p class="lc-stack">Adobe Creative Suite · Figma · UX/UI · Branding</p>
+			</button>
+			<button type="button" class="lens-card is-dev" data-set-lens="dev" aria-pressed="false">
+				<span class="lc-kicker">Profilo 02</span>
+				<div class="lens-card-copy"><h2>Developer</h2><p>Costruisco applicazioni e API solide, dal primo componente alla produzione.</p></div>
+				<p class="lc-stack">C/C++ · JS/TS · Python · HTML/CSS · React</p>
+			</button>
+		</div>
+		<p class="hero-eyebrow">Marianna Cecchelli — Full-stack Developer &amp; Visual Designer</p>
+	</div>
+	<div class="lens-sweep" aria-hidden="true"></div>
+
+	<header class="site-header">
+		<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="Marianna Cecchelli" class="logo-img"></a>
+		<div class="lens-pill"><span>Profilo: <b id="lens-name">—</b></span><button type="button" id="lens-swap">ribalta</button></div>
+		<nav class="nav" id="site-nav">
+			<a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="contatti.html">Contatti</a>
+		</nav>
+		<button class="nav-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+	</header>
+
+	<main id="top">
+		<section class="row-block teaser-section">
+			<div class="row-inner teaser-layout">
+				<div>
+					<p class="meta" data-reveal>Portfolio / Coming soon</p>
+					<h1 class="teaser-title" data-reveal>Sto preparando <strong>qualcosa.</strong></h1>
+					<a class="teaser-back" href="index.html" data-reveal>Torna alla home</a>
+				</div>
+				<div class="teaser-copy" data-reveal>
+					<p>I miei progetti sono in un hard disk far away.</p>
+					<p>Appena riesco a recuperarlo, li caricherò qui. Nel frattempo, il sito è online e io sono raggiungibile.</p>
+					<div class="teaser-note"><span>Stato del portfolio</span><p>Archivio in viaggio.<br>Progetti in arrivo.</p></div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="row-inner">
+			<div class="footer-main">
+				<div class="footer-brand"><a href="index.html" class="footer-logo-link"><img src="assets/img/logo.png" alt="Marianna Cecchelli" class="logo-img footer-logo"></a><p>Visual Designer &amp; Full-Stack Developer.<br>Firenze, in sede o da remoto.</p></div>
+				<nav class="footer-nav" aria-label="Navigazione footer"><p class="footer-label">Esplora</p><a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="contatti.html">Contatti</a></nav>
+				<div class="footer-contact"><p class="footer-label">Contatti</p><a href="mailto:cecchelli.marianna@gmail.com"><span>Mail</span></a><a href="https://www.linkedin.com/in/marianna-cecchelli-49634823" target="_blank" rel="noopener"><span>LinkedIn</span></a><a href="https://github.com/mcecchel" target="_blank" rel="noopener"><span>GitHub</span></a></div>
+			</div>
+			<div class="footer-bottom"><p>© <span id="year"></span> Marianna Cecchelli</p><p>Contenuti e progetti in aggiornamento</p></div>
+		</div>
+	</footer>
+	<script src="js/script.js"></script>
+</body>
+</html>

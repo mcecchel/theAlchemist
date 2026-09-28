@@ -73,138 +73,37 @@
 </header>
 
 <main id="top">
+<style>
+	.teaser-section{ min-height:calc(100vh - 190px); display:flex; align-items:center; }
+	.teaser-layout{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr); gap:8vw; align-items:center; }
+	.teaser-title{ font-size:clamp(3.4rem,9vw,8rem); line-height:.95; max-width:8ch; color:var(--text); }
+	.teaser-title strong{ color:var(--dom); display:block; }
+	.teaser-copy{ max-width:42ch; }
+	.teaser-copy p{ color:var(--dim); font-size:1.08rem; margin-top:24px; }
+	.teaser-copy p:first-child{ margin-top:0; color:var(--text); font-size:1.25rem; }
+	.teaser-note{ border-left:2px solid var(--dom); padding:24px 0 24px 26px; }
+	.teaser-note span{ display:block; font-family:var(--ff-mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--dom); margin-bottom:16px; }
+	.teaser-note p{ color:var(--text); font-size:1.45rem; line-height:1.25; }
+	.teaser-back{ display:inline-block; margin-top:34px; border-bottom:2px solid var(--dom); padding-bottom:5px; font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
+	@media (max-width:700px){ .teaser-section{ min-height:auto; } .teaser-layout{ grid-template-columns:1fr; gap:54px; } .teaser-title{ font-size:clamp(3.5rem,18vw,6rem); } }
+</style>
 
-  <section class="row-block page-head">
-    <div class="row-inner">
-      <p class="meta" data-reveal>Progetti</p>
-      <h2 class="section-title" data-reveal>Portfolio</h2>
-      <div class="row-divider"></div>
+<canvas id="particles-canvas" aria-hidden="true" style="display:none"></canvas>
 
-      <p class="lead" data-reveal style="margin-bottom:38px;"
-         data-both="Sviluppo, brand identity, WordPress e video. Il filtro parte da tutto: scegli tu da dove entrare."
-         data-design="Il filtro parte da Brand &amp; Design, perché è il profilo che stai guardando. I progetti di sviluppo restano lì, a un click."
-         data-dev="Il filtro parte da Web Development, perché è il profilo che stai guardando. I progetti di design restano lì, a un click.">
-        Sviluppo, brand identity, WordPress e video. Il filtro parte da tutto: scegli tu da dove entrare.
-      </p>
-
-      <div class="work-filters" data-reveal>
-        <button class="filter-btn is-active" data-filter="all">Tutti</button>
-        <button class="filter-btn" data-filter="web">Web Development</button>
-        <button class="filter-btn" data-filter="brand">Brand &amp; Design</button>
-        <button class="filter-btn" data-filter="wp">WordPress &amp; Strategy</button>
-        <button class="filter-btn" data-filter="video">Video</button>
-      </div>
-
-      <div class="work-grid">
-
-        <article class="work-card" data-category="web" data-lens="dev" data-reveal>
-          <div class="work-media"><img src="assets/img/project-itrad-web.svg" alt="ITRAD — applicazioni web industriali" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>Web Development</span></div>
-            <h3>ITRAD — Applicazioni web industriali</h3>
-            <p data-both="Sviluppo e manutenzione di applicazioni web in ambiente aerospace &amp; defense, con focus su qualità del codice e scalabilità."
-               data-dev="Back-end Python/FastAPI, front-end TypeScript, API REST, code review e workflow Git in ambiente aerospace &amp; defense."
-               data-design="Interfacce per uso industriale: densità di dati alta, gerarchie chiare, stati leggibili anche sotto pressione operativa.">
-              Sviluppo e manutenzione di applicazioni web in ambiente aerospace &amp; defense, con focus su qualità del codice e scalabilità.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-itrad-brand.svg" alt="ITRAD — rebranding" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>Brand &amp; Design</span></div>
-            <h3>ITRAD — Rebranding</h3>
-            <p data-both="Rebranding completo: logo, sistema tipografico, palette colori e brand guidelines."
-               data-design="Rebranding completo: logo, sistema tipografico, palette colori, applicazioni e brand guidelines per un'azienda industriale."
-               data-dev="L'identità è poi diventata la base visiva delle interfacce che sviluppo per la stessa azienda: un sistema unico.">
-              Rebranding completo: logo, sistema tipografico, palette colori e brand guidelines.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="wp brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-edv.svg" alt="EdV — A Garden with a View" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>WordPress &amp; Strategy</span><span>Brand</span></div>
-            <h3>EdV — A Garden with a View</h3>
-            <p data-both="Rebranding, sito web e podcast per un brand locale."
-               data-design="Rebranding e identità, estesa al sito e alla comunicazione del podcast."
-               data-dev="Sito su WordPress: tema, struttura dei contenuti e messa a terra tecnica del brand.">
-              Rebranding, sito web e podcast per un brand locale.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="wp brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-dileonardo.svg" alt="DiLeonardo" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>WordPress &amp; Strategy</span></div>
-            <h3>DiLeonardo</h3>
-            <p data-both="Presenza digitale e comunicazione per un cliente locale: sito, contenuti e coerenza visiva."
-               data-design="Identità e comunicazione visiva coordinata, dal sito ai materiali."
-               data-dev="Sito WordPress e struttura dei contenuti, con impianto tecnico manutenibile dal cliente.">
-              Presenza digitale e comunicazione per un cliente locale: sito, contenuti e coerenza visiva.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="wp brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-territorio.svg" alt="Marketing territoriale" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>WordPress &amp; Strategy</span></div>
-            <h3>Marketing territoriale</h3>
-            <p data-both="Progetti di promozione del territorio: strategia digitale, contenuti e identità visiva."
-               data-design="Sistema visivo e contenuti per raccontare un territorio senza cadere nel folklore."
-               data-dev="Impianto web e gestione dei contenuti per campagne di promozione territoriale.">
-              Progetti di promozione del territorio: strategia digitale, contenuti e identità visiva.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-distanziamento.svg" alt="Mostra D-I-S-T-A-N-Z-I-A-M-E-N-T-O" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>Brand &amp; Design</span><span>Mostra</span></div>
-            <h3>D-I-S-T-A-N-Z-I-A-M-E-N-T-O</h3>
-            <p data-both="Progetto espositivo presentato a IED Firenze e pubblicato su FrizziFrizzi."
-               data-design="Progetto espositivo: ricerca visiva sul distanziamento, esposto a IED Firenze e pubblicato su FrizziFrizzi."
-               data-dev="Progetto espositivo esposto a IED Firenze e pubblicato su FrizziFrizzi — ricerca visiva, fuori dal browser.">
-              Progetto espositivo presentato a IED Firenze e pubblicato su FrizziFrizzi.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="video brand" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-spot.svg" alt="Spot School Award 2023" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>Video</span></div>
-            <h3>Spot School Award 2023</h3>
-            <p data-both="Short List Nazionale, sezione TV."
-               data-design="Short List Nazionale, sezione TV: concept, direzione visiva e realizzazione."
-               data-dev="Short List Nazionale, sezione TV — progetto video.">
-              Short List Nazionale, sezione TV.
-            </p>
-          </div>
-        </article>
-
-        <article class="work-card" data-category="video" data-lens="design" data-reveal>
-          <div class="work-media"><img src="assets/img/project-fiorentina.svg" alt="Il video di Lorenzo 26 — ACF Fiorentina" loading="lazy"></div>
-          <div class="work-body">
-            <div class="work-tags"><span>Video</span></div>
-            <h3>ACF Fiorentina — Il video di Lorenzo 26</h3>
-            <p data-both="Secondo posto al contest video."
-               data-design="Secondo posto: montaggio, ritmo e racconto visivo."
-               data-dev="Secondo posto al contest video.">
-              Secondo posto al contest video.
-            </p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
+<section class="row-block teaser-section">
+	<div class="row-inner teaser-layout">
+		<div>
+			<p class="meta" data-reveal>Portfolio / Coming soon</p>
+			<h1 class="teaser-title" data-reveal>Sto preparando <strong>qualcosa.</strong></h1>
+			<a class="teaser-back" href="index.html" data-reveal>Torna alla home</a>
+		</div>
+		<div class="teaser-copy" data-reveal>
+			<p>I miei progetti sono in un hard disk far away.</p>
+			<p>Appena riesco a recuperarlo, li caricherò qui. Nel frattempo, il sito è online e io sono raggiungibile.</p>
+			<div class="teaser-note"><span>Stato del portfolio</span><p>Archivio in viaggio.<br>Progetti in arrivo.</p></div>
+		</div>
+	</div>
+</section>
 
 </main>
 
