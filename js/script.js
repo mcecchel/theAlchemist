@@ -80,7 +80,7 @@ function setLens(next, { animate = true } = {}) {
 	// L'attributo sull'elemento html attiva le variabili e le regole CSS del profilo.
 	if (lens) root.setAttribute('data-lens', lens);
 	else root.removeAttribute('data-lens');
-	refreshCoverParticles();
+	refreshCoverParticles(true);
 
 	storeLens(lens);
 	applyCopy();
@@ -167,17 +167,18 @@ function createParticleField(canvas, { count, withIntro = false, coverEl = null 
 	const SIMPLE_FADE_DURATION = 900;
 
 	let w, h, particles;
-	const startTime = performance.now();
+	let startTime = performance.now();
 
 	function resize() {
 		w = canvas.width = canvas.offsetWidth;
 		h = canvas.height = canvas.offsetHeight;
 	}
 
-	function refresh() {
+	function refresh(restart = false) {
+		if (restart) startTime = performance.now();
 		const wasHidden = !w || !h;
 		resize();
-		if (wasHidden && w && h) makeParticles();
+		if ((restart || wasHidden) && w && h) makeParticles();
 	}
 
 	function makeParticles() {
@@ -314,7 +315,7 @@ refreshCoverParticles = createParticleField(document.getElementById('particles-c
 	count: 260,
 	withIntro: true,
 	coverEl: coverWelcome,
-});
+}) || (() => {});
 createParticleField(document.getElementById('hero-particles-canvas'), {
 	count: 90,
 	withIntro: false,
@@ -335,9 +336,15 @@ if (rollStage && rollCover && !reducedMotion) {
 		const total = rollStage.offsetHeight - window.innerHeight;
 		const scrolled = -rect.top;
 		const progress = Math.min(Math.max(scrolled / total, 0), 1);
-		rollCover.style.transform = `rotateX(${progress * -100}deg) scale(${1 - progress * 0.1})`;
-		rollCover.style.opacity = String(1 - progress * 1.15);
-		rollCover.style.pointerEvents = progress > 0.85 ? 'none' : 'auto';
+		const eased = progress * progress * (3 - 2 * progress);
+		rollCover.style.transform = `rotateX(${eased * -58}deg) scale(${1 - eased * 0.02})`;
+		rollCover.style.opacity = String(Math.max(0, 1 - eased * 1.12));
+		rollCover.style.pointerEvents = progress > 0.9 ? 'none' : 'auto';
+		const hero = rollStage.querySelector('.roll-hero-landing');
+		if (hero) {
+			hero.style.opacity = String(0.35 + eased * 0.65);
+			hero.style.transform = `translateY(${(1 - eased) * 26}px) scale(${0.985 + eased * 0.015})`;
+		}
 	};
 	window.addEventListener('scroll', onRollScroll, { passive: true });
 	onRollScroll();
