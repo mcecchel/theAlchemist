@@ -464,6 +464,10 @@ html[data-lens] .skill-col:hover{ opacity:1; }
 .exp-item h3{ font-size:1.1rem; margin-bottom:4px; }
 .exp-role{ font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.08em; color:var(--dim); margin-bottom:10px; }
 .exp-item p{ color:var(--dim); font-size:.92rem; }
+.exp-item ul{ list-style:disc; margin:0 0 16px 1.2em; color:var(--dim); }
+.exp-item li{ color:var(--dim); font-size:.92rem; font-weight:400; }
+.exp-item ul.exp-projects,
+.exp-item ul.exp-projects li{ color:var(--text); }
 
 /* =========================================================================
 	 CONTATTI
