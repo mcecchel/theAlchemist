@@ -150,7 +150,7 @@ PARTICLE_COLORS.forEach((color) => {
 
 // Crea un campo riutilizzabile. withIntro aggiunge la sequenza iniziale:
 // apparizione casuale, dissolvenza del testo, formazione del cerchio ed espansione.
-function createParticleField(canvas, { count, withIntro = false, coverEl = null }) {
+function createParticleField(canvas, { count, withIntro = false, coverEl = null, constellation = false }) {
 	if (!canvas || reducedMotion) return;
 	const ctx = canvas.getContext('2d');
 	const mouse = { x: null, y: null, radius: 110 };
@@ -278,10 +278,33 @@ function createParticleField(canvas, { count, withIntro = false, coverEl = null 
 
 			const sprite = glowSprites[p.color];
 			const size = p.r * 3;
-			ctx.globalAlpha = p.alpha * appearAlpha;
+			const breath = constellation ? 0.82 + Math.sin(now * 0.001 + p.floatSeed) * 0.18 : 1;
+			p.currentAlpha = p.alpha * appearAlpha * breath;
+			ctx.globalAlpha = p.currentAlpha;
 			ctx.drawImage(sprite, p.x - size / 2, p.y - size / 2, size, size);
 			ctx.globalAlpha = 1;
 		});
+
+		if (constellation) {
+			const maxLinkDistance = 120;
+			ctx.lineWidth = 0.8;
+			for (let i = 0; i < particles.length; i += 1) {
+				for (let j = i + 1; j < particles.length; j += 1) {
+					const first = particles[i];
+					const second = particles[j];
+					const distance = Math.hypot(first.x - second.x, first.y - second.y);
+					if (distance > maxLinkDistance) continue;
+					ctx.strokeStyle = first.color;
+					ctx.globalAlpha = Math.min(first.currentAlpha, second.currentAlpha)
+						* (1 - distance / maxLinkDistance) * 0.24;
+					ctx.beginPath();
+					ctx.moveTo(first.x, first.y);
+					ctx.lineTo(second.x, second.y);
+					ctx.stroke();
+				}
+			}
+			ctx.globalAlpha = 1;
+		}
 
 		requestAnimationFrame(step);
 	}
@@ -321,8 +344,9 @@ createParticleField(document.getElementById('hero-particles-canvas'), {
 	withIntro: false,
 });
 createParticleField(document.getElementById('gate-particles-canvas'), {
-	count: 90,
+	count: 150,
 	withIntro: false,
+	constellation: true,
 });
 
 // Il progresso dello scroll controlla contemporaneamente rotazione, opacità
