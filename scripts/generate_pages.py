@@ -11,20 +11,20 @@ ROOT = Path(__file__).resolve().parent.parent
 # Metadati per ogni pagina
 PAGES = {
 	'index.html': {
-		'title': 'Marianna Cecchelli — Web Developer & Visual Designer',
-		'desc': 'Portfolio di Marianna Cecchelli — Web Developer & Visual Designer. Firenze.',
+		'title': 'Marianna Cecchelli — Software Developer & Visual Designer',
+		'desc': 'Portfolio di Marianna Cecchelli — Software Developer & Visual Designer. Firenze.',
 	},
 	'about.html': {
 		'title': 'About — Marianna Cecchelli',
-		'desc': 'Percorso, formazione, competenze ed esperienze di Marianna Cecchelli — Web Developer & Visual Designer.',
+		'desc': 'Percorso, formazione, competenze ed esperienze di Marianna Cecchelli — Software Developer & Visual Designer.',
 	},
 	'portfolio.html': {
 		'title': 'Portfolio — Marianna Cecchelli',
-		'desc': 'Progetti di Marianna Cecchelli: sviluppo web, brand identity, WordPress & strategy, video.',
+		'desc': 'Progetti di Marianna Cecchelli: sviluppo  e software, brand identity, WordPress & strategy, video.',
 	},
 	'contatti.html': {
 		'title': 'Contatti — Marianna Cecchelli',
-		'desc': 'Contatti di Marianna Cecchelli — Web Developer & Visual Designer, Firenze.',
+		'desc': 'Contatti di Marianna Cecchelli — Software Developer & Visual Designer, Firenze.',
 	},
 }
 
