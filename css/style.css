@@ -425,7 +425,38 @@ html[data-lens="dev"] .work-card[data-lens="design"],
 html[data-lens="design"] .work-card[data-lens="dev"]{ opacity:.42; }
 html[data-lens] .work-card:hover{ opacity:1; }
 
-.work-more{ margin-top:46px; }
+/* --- anteprima progetti (home): card a pannello, come i blocchi servizio --- */
+.work-grid .work-card{
+	--c:197,64,182;                       /* magenta = sviluppo */
+	background:rgba(242,241,248,.035); border:1px solid rgba(242,241,248,.12);
+	transition:opacity .7s ease, transform .3s ease, border-color .3s ease, background .3s ease;
+}
+.work-grid .work-card[data-lens="design"]{ --c:60,133,255; }  /* blu = design */
+.work-grid .work-card::after{
+	content:''; position:absolute; left:-1px; top:-1px; bottom:-1px; width:2px;
+	background:rgb(var(--c)); z-index:2;
+}
+.work-grid .work-card.is-visible:hover{
+	transform:translateY(-4px); border-color:rgba(var(--c),.55); background:rgba(var(--c),.06);
+}
+.work-grid .work-media{ border:0; border-bottom:1px solid rgba(242,241,248,.1); }
+.work-grid .work-body{ display:flex; flex-direction:column; flex:1; padding:20px 24px 22px; }
+.work-grid .work-tags{ margin-bottom:12px; }
+.work-grid .work-tags span{
+	font-weight:700; color:rgb(var(--c)); border:1px solid rgba(var(--c),.45); padding:3px 9px;
+}
+.work-grid .work-body h3{ font-size:1.3rem; margin-bottom:8px; }
+.work-grid .work-copy{ margin-bottom:20px; }
+.work-grid .work-text{ font-size:.95rem; line-height:1.5; color:var(--text); }
+.work-grid .work-credit{ margin-top:8px; font-size:.78rem; line-height:1.5; color:var(--dim); opacity:.8; }
+.work-grid .work-stack{
+	margin-top:auto; padding-top:14px; border-top:1px dashed rgba(242,241,248,.16);
+	font-family:var(--ff-mono); font-size:.66rem; letter-spacing:.02em; line-height:1.7; color:var(--dim);
+	transition:color .25s ease;
+}
+.work-grid .work-card:hover .work-stack{ color:var(--text); }
+
+.work-more{ margin-top:46px; text-align:center; }
 .btn{
 	display:inline-block; padding:13px 26px; border:1px solid var(--dom); border-radius:999px;
 	font-family:var(--ff-mono); font-size:.74rem; letter-spacing:.12em; text-transform:uppercase; color:var(--dom);
