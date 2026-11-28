@@ -19,4 +19,9 @@ Sito statico in HTML, CSS e JavaScript vanilla, senza dipendenze.
 
 ## Deploy
 
-Il sito è ospitato su Netsons (cPanel). Procedura di pubblicazione: da documentare.
+Il sito è ospitato su Netsons (cPanel) e i file si caricano a mano con il File Manager nella cartella `public_html`.
+
+Da caricare: le pagine `.html` nella radice del repo, `css/`, `js/`, `assets/img/`.
+Non servono sul server: `templates/`, `scripts/`, `assets/unused/`, `anteprima-singolo-file/`, `README.md`, `.git`.
+
+Dopo aver modificato un template, rigenera le pagine (`python3 scripts/generate_pages.py`) prima di caricarle.
