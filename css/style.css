@@ -425,6 +425,24 @@ html[data-lens="dev"] .work-card[data-lens="design"],
 html[data-lens="design"] .work-card[data-lens="dev"]{ opacity:.42; }
 html[data-lens] .work-card:hover{ opacity:1; }
 
+/* anteprima home: si vedono solo i progetti del profilo attivo (l'altro lato sta nella pagina Portfolio) */
+html[data-lens="dev"] .work-grid .work-card[data-lens="design"],
+html[data-lens="design"] .work-grid .work-card[data-lens="dev"]{ display:none; }
+
+/* cornice vuota: finché manca l'immagine mostra un segnaposto, poi sparisce da sola */
+.work-grid .work-media:not(:has(img)){
+	display:grid; place-items:center;
+	background:
+		linear-gradient(135deg, rgba(var(--c),.16), rgba(var(--c),.03) 60%, transparent),
+		repeating-linear-gradient(0deg, rgba(242,241,248,.04) 0 1px, transparent 1px 28px),
+		repeating-linear-gradient(90deg, rgba(242,241,248,.04) 0 1px, transparent 1px 28px),
+		rgba(0,0,0,.25);
+}
+.work-grid .work-media:not(:has(img))::before{
+	content:'Anteprima in arrivo'; font-family:var(--ff-mono); font-size:.66rem; letter-spacing:.16em;
+	text-transform:uppercase; color:rgba(var(--c),.8);
+}
+
 /* --- anteprima progetti (home): card a pannello, come i blocchi servizio --- */
 .work-grid .work-card{
 	--c:197,64,182;                       /* magenta = sviluppo */
@@ -456,13 +474,17 @@ html[data-lens] .work-card:hover{ opacity:1; }
 }
 .work-grid .work-card:hover .work-stack{ color:var(--text); }
 
-.work-more{ margin-top:46px; text-align:center; }
+.work-more{ margin-top:46px; display:flex; justify-content:center; flex-wrap:wrap; gap:14px; }
 .btn{
 	display:inline-block; padding:13px 26px; border:1px solid var(--dom); border-radius:999px;
 	font-family:var(--ff-mono); font-size:.74rem; letter-spacing:.12em; text-transform:uppercase; color:var(--dom);
 	transition:background .25s ease, color .25s ease, box-shadow .25s ease;
 }
 .btn:hover{ background:var(--dom); color:var(--bg); box-shadow:0 0 26px rgba(var(--dom-rgb),.4); }
+.btn-soft{ border-color:rgba(242,241,248,.3); color:var(--text); }
+.btn-soft:hover{ border-color:var(--dom); }
+.only-design{ display:none; }
+html[data-lens="design"] .only-design{ display:inline-block; }
 
 /* =========================================================================
 	 ABOUT
