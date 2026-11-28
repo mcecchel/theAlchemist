@@ -1,7 +1,7 @@
 # Costruisce le pagine autoportanti: inlinea css, js, font e immagini.
 import re, base64, urllib.parse, pathlib, mimetypes
 
-SRC = pathlib.Path('.')
+SRC = pathlib.Path(__file__).resolve().parent.parent
 OUT = SRC / 'anteprima-singolo-file'
 OUT.mkdir(exist_ok=True)
 

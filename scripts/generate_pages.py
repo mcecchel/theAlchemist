@@ -6,6 +6,8 @@ Riduce la duplicazione tra le pagine mantenendo una sorgente di verità unica.
 
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+
 # Metadati per ogni pagina
 PAGES = {
 	'index.html': {
@@ -37,7 +39,7 @@ def mark_current_nav_link(html, page_name):
 
 
 def render_page(base_template, page_name, meta):
-	content_file = Path(f'templates/{Path(page_name).stem}_content.html')
+	content_file = ROOT / 'templates' / f'{Path(page_name).stem}_content.html'
 	if not content_file.exists():
 		print(f'⚠ {content_file} non trovato, salto {page_name}')
 		return None
@@ -51,13 +53,13 @@ def render_page(base_template, page_name, meta):
 
 
 def generate_pages():
-	base_template = Path('templates/base.html').read_text()
+	base_template = (ROOT / 'templates' / 'base.html').read_text()
 	
 	for page_name, meta in PAGES.items():
 		html = render_page(base_template, page_name, meta)
 		if html is None:
 			continue
-		Path(page_name).write_text(html)
+		(ROOT / page_name).write_text(html)
 		print(f'✓ {page_name}')
 
 if __name__ == '__main__':
