@@ -570,7 +570,8 @@ html[data-lens] .skill-col:hover{ opacity:1; }
 	.about-sec-grid{ grid-template-columns:1fr; gap:26px; }
 	.about-sec-head{ position:static; }
 }
-.about-sec-body .work-more{ justify-content:flex-start; margin-top:36px; }
+.about-sec .work-more{ justify-content:flex-start; margin-top:40px; }
+.about-sec-grid > .about-more{ grid-column:1 / -1; margin-top:0; }
 
 /* --- About: competenze Developer raccontate in schede --- */
 .skills-stack{ display:flex; flex-direction:column; gap:26px; }
@@ -596,12 +597,9 @@ html[data-lens] .skill-col:hover{ opacity:1; }
 }
 .exp-item p.skill-stack{ margin-top:14px; font-size:.66rem; max-width:46ch; }
 .skill-block.is-design{ --c:60,133,255; }
-html[data-lens="design"] .skill-block.is-design{ order:-1; }
-html[data-lens="dev"] .skill-block.is-design{ opacity:.6; }
-html[data-lens="dev"] .skill-block.is-design:hover{ opacity:1; }
-html[data-lens="dev"] .skill-block.is-dev{ order:-1; }
-html[data-lens="design"] .skill-block.is-dev{ opacity:.6; }
-html[data-lens="design"] .skill-block.is-dev:hover{ opacity:1; }
+/* competenze separate: si vede solo il blocco del profilo attivo */
+html[data-lens="dev"] .skill-block.is-design,
+html[data-lens="design"] .skill-block.is-dev{ display:none; }
 
 /* =========================================================================
 	 CONTATTI
