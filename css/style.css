@@ -517,6 +517,8 @@ html[data-lens="design"] .only-design{ display:inline-block; }
 .edu-list li strong{ font-weight:700; }
 .edu-list li em{ display:block; font-style:normal; color:var(--dim); font-size:.9rem; }
 .edu-list li .edu-when{ font-family:var(--ff-mono); font-size:.72rem; color:var(--dim); letter-spacing:.08em; white-space:nowrap; }
+.award-link{ border-bottom:1px solid rgba(242,241,248,.25); padding-bottom:1px; transition:color .25s ease, border-color .25s ease; }
+.award-link:hover{ color:var(--dom); border-color:var(--dom); }
 .lang-line{ margin-top:26px; font-family:var(--ff-mono); font-size:.78rem; color:var(--dim); letter-spacing:.06em; }
 
 /* competenze raggruppate per anima: la dualità guida la struttura */
@@ -556,6 +558,50 @@ html[data-lens] .skill-col:hover{ opacity:1; }
 .exp-item li{ color:var(--dim); font-size:.92rem; font-weight:400; }
 .exp-item ul.exp-projects,
 .exp-item ul.exp-projects li{ color:var(--text); }
+
+/* --- About: sezioni compatte (etichetta a sinistra, contenuto a destra) --- */
+.page-head .section-title{ font-size:clamp(2.2rem,5vw,3.4rem); }
+.about-sec{ padding:72px 6vw; border-top:1px solid rgba(242,241,248,.08); }
+.about-sec-grid{ display:grid; grid-template-columns:200px 1fr; gap:48px; align-items:start; }
+.about-sec-head{ position:sticky; top:96px; }
+.about-sec-title{ font-size:1.6rem; margin-top:8px; color:var(--dom); }
+@media (max-width:860px){
+	.about-sec{ padding:52px 6vw; }
+	.about-sec-grid{ grid-template-columns:1fr; gap:26px; }
+	.about-sec-head{ position:static; }
+}
+.about-sec-body .work-more{ justify-content:flex-start; margin-top:36px; }
+
+/* --- About: competenze Developer raccontate in schede --- */
+.skills-stack{ display:flex; flex-direction:column; gap:26px; }
+.skill-block{ --c:197,64,182; }
+.skill-block-label{
+	display:flex; align-items:center; gap:12px; margin-bottom:16px;
+	font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--dim);
+}
+.skill-cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr)); gap:18px; }
+.skill-card{
+	position:relative; display:flex; flex-direction:column; padding:22px 24px 20px;
+	background:rgba(242,241,248,.035); border:1px solid rgba(242,241,248,.12);
+	transition:border-color .3s ease, background .3s ease;
+}
+.skill-card::after{ content:''; position:absolute; left:-1px; top:-1px; bottom:-1px; width:2px; background:rgb(var(--c)); }
+.skill-card:hover{ border-color:rgba(var(--c),.5); background:rgba(var(--c),.06); }
+.skill-card h4{ font-size:1.05rem; margin-bottom:8px; }
+.skill-card p{ font-size:.92rem; line-height:1.55; color:var(--dim); margin-bottom:16px; }
+.skill-card .skill-stack{ margin:auto 0 0; }
+.skill-stack{
+	padding-top:12px; border-top:1px dashed rgba(242,241,248,.16);
+	font-family:var(--ff-mono); font-size:.66rem; letter-spacing:.02em; line-height:1.7; color:var(--dim);
+}
+.exp-item p.skill-stack{ margin-top:14px; font-size:.66rem; max-width:46ch; }
+.skill-block.is-design{ --c:60,133,255; }
+html[data-lens="design"] .skill-block.is-design{ order:-1; }
+html[data-lens="dev"] .skill-block.is-design{ opacity:.6; }
+html[data-lens="dev"] .skill-block.is-design:hover{ opacity:1; }
+html[data-lens="dev"] .skill-block.is-dev{ order:-1; }
+html[data-lens="design"] .skill-block.is-dev{ opacity:.6; }
+html[data-lens="design"] .skill-block.is-dev:hover{ opacity:1; }
 
 /* =========================================================================
 	 CONTATTI
