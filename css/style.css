@@ -680,6 +680,27 @@ html[data-lens="design"] .skill-block.is-dev{ display:none; }
 .contact-social-links a{ display:inline-flex; align-items:center; gap:10px; }
 .contact-social-links a:hover{ color:var(--dom); }
 .contact-page-links{ margin-top:36px; gap:24px; }
+
+/* --- pagina Contatti: messaggio a sinistra, scheda con i canali a destra --- */
+.contact-hero{ display:grid; grid-template-columns:1.15fr 1fr; gap:56px; align-items:start; margin-top:44px; padding-bottom:64px; }
+.contact-hero .contact-title{ margin-top:0; }
+.contact-card{
+	position:relative; padding:34px 36px 28px;
+	background:rgba(var(--dom-rgb),.06); border:1px solid rgba(var(--dom-rgb),.35);
+}
+.contact-card::after{ content:''; position:absolute; left:-1px; top:-1px; bottom:-1px; width:2px; background:var(--dom); }
+.contact-card-label{ font-family:var(--ff-mono); font-size:.66rem; letter-spacing:.16em; text-transform:uppercase; color:var(--dom); }
+.contact-mail{
+	display:inline-block; margin:10px 0 24px; font-size:clamp(1.05rem,1.9vw,1.45rem); font-weight:600;
+	overflow-wrap:anywhere; border-bottom:1px solid rgba(242,241,248,.25); padding-bottom:2px;
+	transition:color .25s ease, border-color .25s ease;
+}
+.contact-mail:hover{ color:var(--dom); border-color:var(--dom); }
+.contact-card .cta-links{ margin-top:30px; }
+@media (max-width:860px){
+	.contact-hero{ grid-template-columns:1fr; gap:36px; }
+	.contact-card{ padding:28px 22px 22px; }
+}
 .contact-icon{ width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 .contact-icon-linkedin, .contact-icon-github{ fill:currentColor; stroke:none; }
 .footer-nav a:hover, .footer-contact a:hover{ color:var(--dom); }
