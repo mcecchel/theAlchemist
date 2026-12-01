@@ -30,7 +30,7 @@ const root = document.documentElement;
 const sweep = document.querySelector('.lens-sweep');
 const lensNameEl = document.getElementById('lens-name');
 const LENS_LABEL = { design: 'Designer', dev: 'Developer' };
-const LENS_FILTER = { design: 'brand', dev: 'web' };
+const LENS_FILTER = { design: 'design', dev: 'dev' };
 
 let lens = null;
 let refreshCoverParticles = () => {};
@@ -377,26 +377,40 @@ if (rollStage && rollCover && !reducedMotion) {
 // Questa sezione gestisce due comportamenti indipendenti: filtro dei progetti
 // nel portfolio e apertura/chiusura della navigazione su schermi piccoli.
 const filterBtns = document.querySelectorAll('.filter-btn');
-const workCards = document.querySelectorAll('.work-card');
+const workCards = document.querySelectorAll('.work-card[data-profile]');
+const filterState = { profile: 'all', origin: 'all' };
 
-function applyFilter(filter) {
-	filterBtns.forEach((b) => b.classList.toggle('is-active', b.dataset.filter === filter));
+// Le card del portfolio hanno data-profile (dev / design) e data-origin
+// (professionale / scolastico / personale): i due filtri si combinano.
+function applyFilters() {
+	filterBtns.forEach((b) => b.classList.toggle('is-active', filterState[b.dataset.group] === b.dataset.filter));
+	let visible = 0;
 	workCards.forEach((card) => {
-		const categories = (card.dataset.category || '').split(' ');
-		const show = filter === 'all' || categories.includes(filter);
+		const show =
+			(filterState.profile === 'all' || card.dataset.profile === filterState.profile) &&
+			(filterState.origin === 'all' || card.dataset.origin === filterState.origin);
 		card.classList.toggle('is-hidden', !show);
+		if (show) visible += 1;
 	});
+	const count = document.querySelector('.work-count');
+	if (count) count.textContent = visible === 1 ? '1 progetto' : `${visible} progetti`;
+	const empty = document.querySelector('.work-empty');
+	if (empty) empty.hidden = visible !== 0;
 }
 
 filterBtns.forEach((btn) => {
-	btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+	btn.addEventListener('click', () => {
+		filterState[btn.dataset.group] = btn.dataset.filter;
+		applyFilters();
+	});
 });
 
-// All'avvio mostra il filtro più pertinente al profilo scelto; il filtro "Tutti"
-// resta disponibile quando non c'è ancora una scelta o tramite il relativo pulsante.
+// All'avvio il filtro "Profilo" parte da quello scelto; "Tutti" resta disponibile
+// quando non c'è ancora una scelta o tramite il relativo pulsante.
 function applyLensToFilters() {
 	if (!filterBtns.length) return;
-	applyFilter(lens ? LENS_FILTER[lens] : 'all');
+	filterState.profile = lens ? LENS_FILTER[lens] : 'all';
+	applyFilters();
 }
 
 const navToggle = document.querySelector('.nav-toggle');

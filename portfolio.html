@@ -7,7 +7,7 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Portfolio — Marianna Cecchelli</title>
-	<meta name="description" content="Progetti di Marianna Cecchelli: sviluppo  e software, brand identity, WordPress & strategy, video.">
+	<meta name="description" content="Progetti di Marianna Cecchelli: software, sistemi e siti web, brand identity, packaging e interfacce.">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
 	<nav class="nav" id="site-nav">
 		<a href="index.html">Home</a>
 		<a href="about.html">About</a>
-		<a href="portfolio-teaser.html">Portfolio</a>
+		<a href="portfolio.html">Portfolio</a>
 		<a href="contatti.html">Contatti</a>
 	</nav>
 	<button class="nav-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="site-nav">
@@ -75,22 +75,184 @@
 </header>
 
 <main id="top">
-<canvas id="particles-canvas" aria-hidden="true" style="display:none"></canvas>
 
-<section class="row-block teaser-section">
-	<div class="row-inner teaser-layout">
-		<div>
-			<p class="meta" data-reveal>Lorem ipsum</p>
-			<h1 class="teaser-title" data-reveal>Lorem ipsum <strong>dolor sit.</strong></h1>
-			<a class="teaser-back" href="index.html" data-reveal>Torna alla home</a>
-		</div>
-		<div class="teaser-copy" data-reveal>
-			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-			<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet.</p>
-			<div class="teaser-note"><span>Lorem ipsum</span><p>Lorem ipsum dolor sit amet.<br>Consectetur adipiscing elit.</p></div>
-		</div>
-	</div>
-</section>
+  <!-- TESTATA + FILTRI + PROGETTI (le card vengono generate da data/projects.json) -->
+  <section class="row-block page-head">
+    <div class="row-inner">
+      <p class="meta" data-reveal>Portfolio</p>
+      <h2 class="section-title" data-reveal>Progetti</h2>
+      <div class="row-divider"></div>
+
+      <p class="lead portfolio-lead" data-reveal
+         data-both="Una selezione di progetti di sviluppo e di design, tra lavoro per clienti, studio e progetti personali."
+         data-dev="Software, sistemi e siti web: progetti di lavoro, di studio a 42 e personali."
+         data-design="Brand identity, packaging, caratteri e interfacce: progetti di lavoro, di studio allo IED e personali.">
+        Una selezione di progetti di sviluppo e di design, tra lavoro per clienti, studio e progetti personali.
+      </p>
+
+      <div class="work-filter-bar" data-reveal>
+        <div class="filter-group" role="group" aria-label="Filtra per profilo">
+          <span class="filter-label">Profilo</span>
+          <div class="work-filters">
+            <button class="filter-btn" type="button" data-group="profile" data-filter="all">Tutti</button>
+            <button class="filter-btn" type="button" data-group="profile" data-filter="dev">Developer</button>
+            <button class="filter-btn" type="button" data-group="profile" data-filter="design">Designer</button>
+          </div>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filtra per tipo di progetto">
+          <span class="filter-label">Tipo</span>
+          <div class="work-filters">
+            <button class="filter-btn" type="button" data-group="origin" data-filter="all">Tutti</button>
+            <button class="filter-btn" type="button" data-group="origin" data-filter="professionale">Professionali</button>
+            <button class="filter-btn" type="button" data-group="origin" data-filter="scolastico">Scolastici</button>
+            <button class="filter-btn" type="button" data-group="origin" data-filter="personale">Personali</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="work-count" aria-live="polite"></p>
+
+      <div class="work-grid work-grid--portfolio">
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Web app</span><img src="assets/img/Novaquest.png" alt="Anteprima di Novaquest WebApp" loading="lazy"></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto di gruppo</span></div>
+					<h3><a class="work-card-link" href="progetto-novaquest.html">Novaquest WebApp</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Scopri nuovi giochi, salva quelli che ami.</p>
+						<p class="work-credit">Con Leonardo Marino e Renato Dei Marini</p>
+					</div>
+					<p class="work-stack">Angular · ASP.NET Core · SQL Server · Docker</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Analisi immagini</span></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Hackathon · Digital Commons Week</span></div>
+					<h3><a class="work-card-link" href="progetto-paramoche.html">Paramoche</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Scova le foto sfocate o scure prima che entrino in una mappa stradale open source.</p>
+						<p class="work-credit">Con Andrea Falconi, Leonardo Menoni, Alessandro Russo e Vlad-Darius Turlas</p>
+					</div>
+					<p class="work-stack">React · FastAPI · C++ · OpenCV · Docker</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="professionale" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Sito web</span><img src="assets/img/ITRAD.png" alt="Anteprima di ITRAD Aerospace &amp; Defense" loading="lazy"></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto individuale</span></div>
+					<h3><a class="work-card-link" href="progetto-itrad.html">ITRAD Aerospace &amp; Defense</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Oltre 10 sezioni in HTML e CSS puro, pensate per ogni schermo.</p>
+					</div>
+					<p class="work-stack">HTML5 · CSS3 · Git</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Infrastruttura</span></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto 42</span></div>
+					<h3><a class="work-card-link" href="progetto-inception.html">Inception</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Un’infrastruttura web completa, in container, costruita da zero.</p>
+					</div>
+					<p class="work-stack">Docker · NGINX · MariaDB · WordPress · TLS</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Rete</span></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto di gruppo · 42</span></div>
+					<h3><a class="work-card-link" href="progetto-ft-irc.html">ft_irc</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Un server IRC multi-client che regge più utenti insieme.</p>
+					</div>
+					<p class="work-stack">C++98 · TCP/IP · Socket · poll</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Sistemi</span></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto 42</span></div>
+					<h3><a class="work-card-link" href="progetto-minishell.html">minishell</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Una shell Unix scritta da zero, con pipeline, redirezioni e heredoc.</p>
+					</div>
+					<p class="work-stack">C · Unix · Processi · Pipe · Segnali</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="dev" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Grafica</span></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto 42</span></div>
+					<h3><a class="work-card-link" href="progetto-cub3d.html">cub3d</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Un labirinto in 2.5D con ray-casting, ispirato a Wolfenstein 3D.</p>
+					</div>
+					<p class="work-stack">C · MiniLibX · Ray-casting</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="design" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Packaging</span><img src="assets/img/Palagio.png" alt="Anteprima di Il Palagio (feat. Sting)" loading="lazy"></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Progetto extrascolastico</span></div>
+					<h3><a class="work-card-link" href="progetto-il-palagio.html">Il Palagio (feat. Sting)</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Etichetta e packaging per la cantina di Sting, ispirati a una sua canzone.</p>
+					</div>
+					<p class="work-stack">Packaging · Etichetta · Edizione limitata</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="design" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Web design</span><img src="assets/img/Babaco.png" alt="Anteprima di Babaco Market" loading="lazy"></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Esercitazione di gruppo</span></div>
+					<h3><a class="work-card-link" href="progetto-babaco-market.html">Babaco Market</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Il podcast di Babaco Market ha un salotto tutto suo, dentro il sito del brand.</p>
+					</div>
+					<p class="work-stack">Web design · Branded podcast</p>
+				</div>
+			</article>
+
+			<article class="work-card" data-profile="design" data-origin="scolastico" data-reveal>
+				<div class="work-media"><span class="work-ribbon">Web design</span><img src="assets/img/SantOrsola.png" alt="Anteprima di Convento di Sant’Orsola" loading="lazy"></div>
+				<div class="work-body">
+					<div class="work-tags"><span>Prototipo di sito</span></div>
+					<h3><a class="work-card-link" href="progetto-sant-orsola.html">Convento di Sant’Orsola</a></h3>
+					<div class="work-copy">
+						<p class="work-text">Un sito prototipo per la riapertura al pubblico dell’ex convento di Firenze.</p>
+					</div>
+					<p class="work-stack">Web design · Desktop e mobile</p>
+				</div>
+			</article>
+
+      </div>
+      <p class="work-empty" hidden>Nessun progetto in questa combinazione, per ora.</p>
+
+      <div class="work-more only-design" data-reveal>
+        <a href="assets/file/Marianna_Cecchelli_Creative_Portfolio.pdf" class="btn btn-soft" target="_blank" rel="noopener">Sfoglia il Creative Portfolio (PDF) ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVITO FINALE -->
+  <section class="row-block portfolio-end">
+    <div class="row-inner">
+      <div class="portfolio-end-box" data-reveal>
+        <p>Hai un progetto in mente?</p>
+        <a href="contatti.html" class="btn">Scrivimi</a>
+      </div>
+    </div>
+  </section>
 
 </main>
 
@@ -108,7 +270,7 @@
 				<p class="footer-label">Esplora</p>
 				<a href="index.html">Home</a>
 				<a href="about.html">About</a>
-				<a href="portfolio-teaser.html">Portfolio</a>
+				<a href="portfolio.html">Portfolio</a>
 				<a href="contatti.html">Contatti</a>
 			</nav>
 

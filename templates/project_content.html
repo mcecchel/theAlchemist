@@ -1,0 +1,30 @@
+
+  <!-- PAGINA PROGETTO — generata da data/projects.json con questo modello -->
+  <section class="row-block project-head">
+    <div class="row-inner">
+      <a class="project-back" href="portfolio.html" data-reveal>← Tutti i progetti</a>
+      <p class="meta" data-reveal>{{META}}</p>
+      <h1 class="project-title" data-reveal>{{TITLE}}</h1>
+      <p class="lead project-lead" data-reveal>{{SUMMARY}}</p>
+    </div>
+  </section>
+
+  <section class="row-block project-detail" data-profile="{{PROFILE}}">
+    <div class="row-inner">
+{{COVER}}
+      <div class="project-layout">
+        <div class="project-text" data-reveal>
+{{BODY}}
+        </div>
+        <aside class="project-aside" data-reveal aria-label="Scheda del progetto">
+          <p class="project-aside-label">Scheda progetto</p>
+{{FACTS}}
+{{LINKS}}
+        </aside>
+      </div>
+{{GALLERY}}
+      <nav class="project-nav" aria-label="Altri progetti">
+{{NAV}}
+      </nav>
+    </div>
+  </section>

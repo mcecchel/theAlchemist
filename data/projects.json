@@ -1,0 +1,258 @@
+{
+  "projects": [
+    {
+      "draft": false,
+      "slug": "novaquest",
+      "title": "Novaquest WebApp",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Web app",
+      "tag": "Progetto di gruppo",
+      "summary": "Scopri nuovi giochi, salva quelli che ami.",
+      "stack": "Angular · ASP.NET Core · SQL Server · Docker",
+      "credit": "Con Leonardo Marino e Renato Dei Marini",
+      "cover": "assets/img/Novaquest.png",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "paramoche",
+      "title": "Paramoche",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Analisi immagini",
+      "tag": "Hackathon · Digital Commons Week",
+      "summary": "Scova le foto sfocate o scure prima che entrino in una mappa stradale open source.",
+      "stack": "React · FastAPI · C++ · OpenCV · Docker",
+      "credit": "Con Andrea Falconi, Leonardo Menoni, Alessandro Russo e Vlad-Darius Turlas",
+      "cover": "",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "itrad",
+      "title": "ITRAD Aerospace & Defense",
+      "profile": "dev",
+      "origin": "professionale",
+      "discipline": "Sito web",
+      "tag": "Progetto individuale",
+      "summary": "Oltre 10 sezioni in HTML e CSS puro, pensate per ogni schermo.",
+      "stack": "HTML5 · CSS3 · Git",
+      "credit": "",
+      "cover": "assets/img/ITRAD.png",
+      "role": "",
+      "period": "",
+      "links": [
+        {
+          "label": "Visita il sito",
+          "url": "https://www.italianatrading.net/"
+        }
+      ],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "inception",
+      "title": "Inception",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Infrastruttura",
+      "tag": "Progetto 42",
+      "summary": "Un’infrastruttura web completa, in container, costruita da zero.",
+      "stack": "Docker · NGINX · MariaDB · WordPress · TLS",
+      "credit": "",
+      "cover": "",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "ft-irc",
+      "title": "ft_irc",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Rete",
+      "tag": "Progetto di gruppo · 42",
+      "summary": "Un server IRC multi-client che regge più utenti insieme.",
+      "stack": "C++98 · TCP/IP · Socket · poll",
+      "credit": "",
+      "cover": "",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "minishell",
+      "title": "minishell",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Sistemi",
+      "tag": "Progetto 42",
+      "summary": "Una shell Unix scritta da zero, con pipeline, redirezioni e heredoc.",
+      "stack": "C · Unix · Processi · Pipe · Segnali",
+      "credit": "",
+      "cover": "",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "cub3d",
+      "title": "cub3d",
+      "profile": "dev",
+      "origin": "scolastico",
+      "discipline": "Grafica",
+      "tag": "Progetto 42",
+      "summary": "Un labirinto in 2.5D con ray-casting, ispirato a Wolfenstein 3D.",
+      "stack": "C · MiniLibX · Ray-casting",
+      "credit": "",
+      "cover": "",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "il-palagio",
+      "title": "Il Palagio (feat. Sting)",
+      "profile": "design",
+      "origin": "scolastico",
+      "discipline": "Packaging",
+      "tag": "Progetto extrascolastico",
+      "summary": "Etichetta e packaging per la cantina di Sting, ispirati a una sua canzone.",
+      "stack": "Packaging · Etichetta · Edizione limitata",
+      "credit": "",
+      "cover": "assets/img/Palagio.png",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "babaco-market",
+      "title": "Babaco Market",
+      "profile": "design",
+      "origin": "scolastico",
+      "discipline": "Web design",
+      "tag": "Esercitazione di gruppo",
+      "summary": "Il podcast di Babaco Market ha un salotto tutto suo, dentro il sito del brand.",
+      "stack": "Web design · Branded podcast",
+      "credit": "",
+      "cover": "assets/img/Babaco.png",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": false,
+      "slug": "sant-orsola",
+      "title": "Convento di Sant’Orsola",
+      "profile": "design",
+      "origin": "scolastico",
+      "discipline": "Web design",
+      "tag": "Prototipo di sito",
+      "summary": "Un sito prototipo per la riapertura al pubblico dell’ex convento di Firenze.",
+      "stack": "Web design · Desktop e mobile",
+      "credit": "",
+      "cover": "assets/img/SantOrsola.png",
+      "role": "",
+      "period": "",
+      "links": [],
+      "gallery": [],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    },
+    {
+      "draft": true,
+      "slug": "nuovo-progetto",
+      "title": "Titolo del progetto",
+      "profile": "dev",
+      "origin": "personale",
+      "discipline": "Ambito",
+      "tag": "Progetto personale",
+      "summary": "Una frase breve che racconta il progetto.",
+      "stack": "Tecnologia · Tecnologia · Tecnologia",
+      "credit": "",
+      "cover": "assets/img/nome-copertina.png",
+      "role": "",
+      "period": "",
+      "links": [
+        {
+          "label": "Vedi su GitHub",
+          "url": "https://github.com/..."
+        }
+      ],
+      "gallery": [
+        "assets/img/nome-immagine-1.png"
+      ],
+      "body": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; praesent commodo, justo at facilisis posuere, lorem ipsum dolor sit amet."
+      ]
+    }
+  ]
+}

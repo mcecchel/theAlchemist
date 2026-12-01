@@ -34,7 +34,7 @@ def build_page(output_page, source_page):
 pages = [
 	('index.html', 'index.html'),
 	('about.html', 'about.html'),
-	('portfolio.html', 'portfolio-teaser.html'),
+	('portfolio.html', 'portfolio.html'),
 	('portfolio-teaser.html', 'portfolio-teaser.html'),
 	('contatti.html', 'contatti.html'),
 ]
